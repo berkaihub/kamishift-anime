@@ -75,6 +75,25 @@ A girl walks through a green, flooded glass hall and finds a single door. Behind
 📄 [Read the prompt](example/prompt.md) (adjusted to match the final video)  
 ▶️ [Watch the video](example/example.mp4) (20 s, 16:9, 480p draft, Higgsfield Anime Studio)
 
+## 👭 Variation: The Sisters on the Slope
+
+Same skill, completely different look: a night scene with hard cel shading and a red glow. A younger sister tries to get past, the older one holds her back. What happened behind her is never shown.
+
+<div align="center">
+<img src="example/sisters/preview.gif" alt="Animated preview: an older sister holds back her younger sister on a slope at night" width="720">
+</div>
+
+| 1. Running | 2. Stop! |
+|:---:|:---:|
+| <img src="example/sisters/screenshots/01-run.jpg" alt="The younger sister runs with her hand reaching out" width="400"> | <img src="example/sisters/screenshots/02-stop.jpg" alt="The older sister holds out her open hand" width="400"> |
+| **3. Caught** | **4. Struggle** |
+| <img src="example/sisters/screenshots/03-catch.jpg" alt="The sisters collide on the slope" width="400"> | <img src="example/sisters/screenshots/04-struggle.jpg" alt="The older sister in tears while holding her sister" width="400"> |
+| **5. The reflection** | **6. Don't look** |
+| <img src="example/sisters/screenshots/05-eye.jpg" alt="Close-up of an eye with a tear" width="400"> | <img src="example/sisters/screenshots/06-shield.jpg" alt="A hand covers the younger sister's eyes" width="400"> |
+
+📄 [Read the prompt](example/sisters/prompt.md)  
+▶️ [Watch the video](example/sisters/sisters.mp4) (19 s, 16:9, 480p draft, Higgsfield Anime Studio Video)
+
 ## 🧰 Prompt toolbox
 
 | Tool | What it is for |
@@ -102,5 +121,6 @@ A girl walks through a green, flooded glass hall and finds a single door. Behind
     ├── prompt.md       master prompt of the example
     ├── example.mp4     the video
     ├── preview.gif     animated preview
-    └── screenshots/    stills from the video
+    ├── screenshots/    stills from the video
+    └── sisters/        second example: prompt, video, preview, screenshots
 ```
