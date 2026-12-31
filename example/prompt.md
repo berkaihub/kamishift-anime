@@ -1,6 +1,6 @@
-# Die Tür in der Ruine
+# The Door in the Ruin
 
-Modell: Higgsfield Anime Studio Video, Stil "Handgezeichneter Anime-Film", 20 s, 16:9
+Model: Higgsfield Anime Studio Video, style "Hand-drawn anime film" (id: film), 20 s, 16:9
 
 ```
 SOUND. No music of any kind. Only breathing and sound effects: water splashes, a brass ring clinks, hinges groan, fire roars.

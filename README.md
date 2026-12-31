@@ -1,22 +1,22 @@
 # Kamishift-Anime
 
-Ein Skill, der aus Referenzbildern oder -videos einen Anime-Stil liest und daraus Szenen-Prompts für Higgsfield Anime Studio baut.
+A skill that reads an anime style from reference images or videos and turns it into scene prompts for Higgsfield Anime Studio.
 
-## Ablauf
+## How it works
 
-1. Referenzen hochladen (Bilder oder Videos)
-2. Stil-Beschreibung prüfen und mit Ja oder Nein beantworten
-3. Thema beschreiben
-4. Master-Prompt kopieren oder direkt generieren
+1. Upload references (images or videos)
+2. Review the style description and answer yes or no
+3. Describe your topic
+4. Copy the master prompt or generate right away
 
-## Nutzung
+## Usage
 
-- **Claude:** den Inhalt von [SKILL.md](SKILL.md) als eigenen Skill speichern.
-- **Andere KIs:** den Text aus `SKILL.md` an den Anfang des Chats kopieren.
+- **Claude:** save the content of [SKILL.md](SKILL.md) as your own skill.
+- **Other AIs:** paste the text of `SKILL.md` at the start of your chat.
 
-## Beispiel aus dem Kamishift-Workflow
+## Example from the Kamishift workflow
 
-Ein Mädchen findet in einer grünen, gefluteten Ruine eine Tür. Dahinter brennt dieselbe Halle.
+A girl finds a door in a green, flooded ruin. Behind it, the same hall is on fire.
 
-- Prompt, angepasst an das fertige Video: [beispiel/prompt.md](beispiel/prompt.md)
-- Video (20 s, 480p-Entwurf): [beispiel/beispiel.mp4](beispiel/beispiel.mp4)
+- Prompt, adjusted to match the final video: [example/prompt.md](example/prompt.md)
+- Video (20 s, 480p draft): [example/example.mp4](example/example.mp4)
